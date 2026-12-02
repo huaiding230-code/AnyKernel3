@@ -4,7 +4,7 @@
 ## AnyKernel setup
 # global properties
 properties() { '
-kernel.string=blu_spark Kernel with SukiSU Ultra + SUSFS for OnePlus 9 Series
+kernel.string=SukiSU + SUSFS for OnePlus 9Pro Series
 do.devicecheck=1
 do.modules=0
 do.systemless=1
